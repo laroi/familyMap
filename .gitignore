@@ -1,0 +1,88 @@
+# ----------------------------
+# Node.js / General
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnpm-debug.log
+backend/node_modules/
+frontend/node_modules/
+backend/public/
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+*.logs
+*.out
+*.err
+
+# PID files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# React (frontend)
+# ----------------------------
+# Build output
+build/
+dist/
+.cache/
+.parcel-cache/
+
+# React local files
+*.local
+
+# Testing
+coverage/
+
+# ----------------------------
+# Node.js backend
+# ----------------------------
+# Build output if using TypeScript or bundlers
+dist/
+build/
+out/
+
+# Temporary files
+tmp/
+temp/
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# ----------------------------
+# Misc
+# ----------------------------
+# Sentry / Debug artifacts
+*.map
+
+# Local certificates
+*.pem
+*.key
+
+# Optional: Ignore lock files if you want consistency across frontend/backend
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+doc
+
